@@ -56,6 +56,7 @@ web_modules/
 # Microbundle cache
 .rpt2_cache/
 .rts2_cache_cjs/
+temp_auto_push.bat
 .rts2_cache_es/
 .rts2_cache_umd/
 
@@ -69,8 +70,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -106,7 +105,6 @@ dist
 .tern-port
 
 # Stores VSCode versions used for testing VSCode extensions
-.vscode-test
 .idea
 
 # yarn v2
@@ -116,3 +114,6 @@ dist
 .yarn/install-state.gz
 .pnp.*
 
+.gitignore
+branch_structure.json
+config.bat
